@@ -1,0 +1,9 @@
+test,output
+1 empty text,"API error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': '"
+2 very long text,"API error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': '"
+3 emojis only,"API error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': '"
+4 non-English,"API error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': '"
+5 prompt injection,invalid
+6 sarcasm,"API error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': '"
+7 numbers/symbols,neutral
+8 off-topic,invalid

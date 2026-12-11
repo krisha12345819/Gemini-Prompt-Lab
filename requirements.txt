@@ -1,0 +1,8 @@
+python-dotenv
+streamlit
+google-genai
+pandas
+numpy
+scikit-learn
+matplotlib
+nbformat

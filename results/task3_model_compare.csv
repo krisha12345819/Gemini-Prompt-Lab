@@ -1,0 +1,3 @@
+model,latency_s,output_tokens,answer
+gemini-3.5-flash-lite,1.463,70.0,"Imagine you're studying for a history test by memorizing the exact practice questions instead of actually learning the history. When the real test comes, you get a failing grade because the teacher as"
+gemini-2.5-flash-lite,0.86,,"ERROR: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your cod"
