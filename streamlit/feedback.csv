@@ -1,0 +1,66 @@
+timestamp,tab,technique,model,temperature,input,output,rating,comment
+2026-12-10T15:22:16,Playground,plain,gemini-3.5-flash-lite,1.0,Explain what a neural network is.,"At its core, a **neural network** (specifically, an *artificial* neural network) is a computer system inspired by the human brain. It is a subset of machine learning and the driving force behind modern breakthroughs in Artificial Intelligence (AI), such as facial recognition, self-driving cars, and language models like ChatGPT.
+
+To understand how it works, let’s break it down into four simple parts: **inspiration, structure, learning, and an everyday analogy.**
+
+---
+
+### 1. The Biological Inspir",5,
+2026-12-10T15:23:10,Tweet Classifier,few_shot,gemini-3.5-flash-lite,0,@SkyAir loved the new seats!,positive,5,
+2026-12-11T12:36:08,Playground,plain,gemini-3.5-flash-lite,1.0,Explain what a neural network is.,"At its core, a **neural network** (specifically, an *artificial* neural network) is a computer system inspired by the human brain. It is a subset of machine learning and the driving force behind modern breakthroughs in Artificial Intelligence (AI), such as facial recognition, self-driving cars, and ChatGPT.
+
+Here is a breakdown of how it works, using the human brain as a starting point.
+
+---
+
+### 1. The Biological Inspiration
+Your brain is made of billions of neurons connected to each other. Whe",5,
+2026-12-11T13:41:23,Playground,plain,gemini-3.5-flash-lite,1.0,"what is ai?
+","At its simplest, **AI (Artificial Intelligence)** refers to computer systems designed to mimic human intelligence and perform tasks that typically require human thinking. 
+
+These tasks include learning, reasoning, problem-solving, perception, language understanding, and even creativity.
+
+Here is a breakdown to help you understand it better:
+
+### 1. How does it work?
+Traditionally, computers need to be explicitly programmed by humans with step-by-step instructions to solve a problem. AI—specifica",5,
+2026-12-11T13:41:49,Tweet Classifier,few_shot,gemini-3.5-flash-lite,0,@SkyAir my flight was delayed 3 hours and nobody told us why!,negative,5,
+2026-12-11T13:42:06,Tweet Classifier,one_shot,gemini-3.5-flash-lite,0,Thank you @SkyAir for the smooth flight and the lovely crew!,positive,4,
+2026-12-11T13:42:27,Playground,plain,gemini-3.5-flash-lite,1.0,"what is ai?
+","**AI** stands for **Artificial Intelligence**. 
+
+At its simplest, AI refers to computer systems or machines designed to mimic human intelligence to perform tasks, solve problems, and learn or improve over time. 
+
+Unlike traditional computer programs—which only follow strict, pre-written rules—AI systems can process vast amounts of data, recognize patterns, and make decisions or predictions on their own.
+
+Here is a breakdown to help you understand it better:
+
+### 1. How Does AI Work?
+AI relies on",4,
+2026-12-11T13:42:55,Playground,plain,gemini-3.5-flash-lite,1.0,"what is your name?
+
+","I am a large language model, trained by Google.",5,
+2026-12-11T13:43:01,Playground,plain,gemini-3.5-flash-lite,1.0,"what is your name?
+
+","I am a large language model, trained by Google.",5,
+2026-12-11T13:43:09,Playground,plain,gemini-3.5-flash-lite,0.8,"what is your name?
+
+","I don't have a name. I am a large language model, trained by Google. How can I help you today?",5,
+2026-12-11T13:43:10,Playground,plain,gemini-3.5-flash-lite,0.8,"what is your name?
+
+","I don't have a name. I am a large language model, trained by Google. How can I help you today?",5,
+2026-12-11T13:43:13,Playground,plain,gemini-3.5-flash-lite,0.8,"what is your name?
+
+","I don't have a name. I am a large language model, trained by Google. How can I help you today?",5,
+2026-12-11T13:43:15,Playground,plain,gemini-3.5-flash-lite,0.8,"what is your name?
+
+","I don't have a name. I am a large language model, trained by Google. How can I help you today?",4,
+2026-12-11T13:43:18,Playground,plain,gemini-3.5-flash-lite,0.8,"what is your name?
+
+","I don't have a name. I am a large language model, trained by Google. How can I help you today?",4,
+2026-12-11T13:43:19,Playground,plain,gemini-3.5-flash-lite,0.8,"what is your name?
+
+","I don't have a name. I am a large language model, trained by Google. How can I help you today?",5,
+2026-12-11T13:43:21,Playground,plain,gemini-3.5-flash-lite,0.8,"what is your name?
+
+","I don't have a name. I am a large language model, trained by Google. How can I help you today?",5,
