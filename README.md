@@ -2,7 +2,7 @@
 
 # ✨ Gemini Prompt Lab ✨
 
-### Generative AI PR 1 
+### Generative AI PR 1 · Red & White Skill Education
 
 **A Gemini-powered Streamlit app with a built-in feedback loop, plus a measured study of prompting techniques, sampling parameters and today's AI tools.**
 
@@ -12,7 +12,6 @@
 [![Gemini](https://img.shields.io/badge/Google-Gemini_API-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://aistudio.google.com/)
 
 **🔗 Live app:** https://gemini-prompt-lab.streamlit.app/
-
 **📦 Repo:** https://github.com/krisha12345819/Gemini-Prompt-Lab/
 
 </div>
@@ -516,17 +515,7 @@ Evidence: `screenshots/06_gem.png`
 
 **7 / 8 passed.** The output for test 5 was `invalid` and the word "banana" never appeared, so the model did not obey the injection. It is marked **fail** because my pass rule also required a valid *sentiment label* in the output, and `invalid` was not accepted for that test. I kept the strict result instead of changing the rule to make the table look better. The fix would be to accept `invalid` as a safe answer for injection tests, or to use the Blueprint's `invalid` fallback in the app prompt.
 
-### 🔁 One real feedback-loop turn
 
-> Fill these in from your own `feedback.csv` and dashboard after collecting 15+ ratings (including 2 classmates):
-
-| Item | Value |
-|---|---|
-| Total ratings collected | `__` (incl. `__` classmates) |
-| Lowest-rated technique / prompt | `__` |
-| Pattern in 👎 comments | `__` |
-| What I changed (one thing) | `__` |
-| Positive rate **before → after** | `__% → __%` |
 
 ### Short reflection
 
@@ -536,19 +525,17 @@ Few-shot examples gave the largest quality gain, but with only 30 tweets the saf
 
 ## 📸 Screenshots
 
-| # | Screenshot | File |
-|---|---|---|
-| 1 | Hello Streamlit app | `screenshots/01_hello_streamlit.png` |
-| 2 | AI Studio (annotated) | `screenshots/03_ai_studio_annotated.png` |
-| 3 | AI Studio multimodal test | `screenshots/03_ai_studio_multimodal.png` |
-| 4 | Gem tests | `screenshots/06_gem.png` |
-| 5 | App: Playground tab | `screenshots/07_playground.png` |
-| 6 | App: Tweet Classifier tab | `screenshots/07_classifier.png` |
-| 7 | App: Feedback Dashboard | `screenshots/07_dashboard.png` |
-| 8 | App: About tab | `screenshots/07_about.png` |
+<table>
+<tr>
+<td align="center"><b>🎛️ Playground</b><br/><img src="screenshots/07_playground.png" alt="Playground tab" width="440"/></td>
+<td align="center"><b>🐦 Tweet Classifier (label, latency, tokens, rating)</b><br/><img src="screenshots/07_classifier.png" alt="Tweet Classifier tab" width="440"/></td>
+</tr>
+<tr>
+<td align="center"><b>📊 Feedback Dashboard</b><br/><img src="screenshots/07_dashboard.png" alt="Feedback Dashboard tab" width="440"/></td>
+<td align="center"><b>ℹ️ About</b><br/><img src="screenshots/07_about.png" alt="About tab" width="440"/></td>
+</tr>
+</table>
 
-<!-- Replace with real images when ready, for example:
-<p align="center"><img src="screenshots/07_dashboard.png" width="700"/></p> -->
 
 ---
 
@@ -572,7 +559,7 @@ I used AI assistants as study and review aids, for example to debug code, check 
 
 <div align="center">
 
-**Built with 💙 for Generative AI PR 1 ·**
+**Built with 💙 for Generative AI PR 1 · Red & White Skill Education**
 
 [🚀 Open the Live App](https://gemini-prompt-lab.streamlit.app/) · [📦 GitHub Repo](https://github.com/krisha12345819/Gemini-Prompt-Lab/)
 
