@@ -1,4 +1,0 @@
-technique,accuracy,macro_f1,invalid_%,avg_tokens,avg_latency_s
-few_shot_original,0.767,0.771,3.3,168.3,1.41
-few_shot_reversed,0.633,0.679,16.7,168.4,2.03
-few_shot_shuffled,0.667,0.671,6.7,168.9,0.88

@@ -1,0 +1,13 @@
+parameter,value,runs_ok,unique_outputs,avg_jaccard
+temperature,0.0,5,5,0.055
+temperature,0.5,5,5,0.076
+temperature,1.0,5,5,0.04
+temperature,1.5,5,5,0.216
+temperature,2.0,5,5,0.029
+top_p,0.1,5,5,0.051
+top_p,0.5,5,5,0.029
+top_p,0.9,5,5,0.049
+top_p,1.0,5,5,0.049
+top_k,1.0,5,4,0.142
+top_k,10.0,5,5,0.078
+top_k,40.0,5,5,0.054

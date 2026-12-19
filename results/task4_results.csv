@@ -1,6 +1,0 @@
-technique,accuracy,macro_f1,invalid_%,avg_tokens,avg_latency_s
-zero_shot,0.633,0.602,0.0,54.7,3.88
-one_shot,0.733,0.723,0.0,75.7,2.43
-few_shot,0.8,0.807,3.3,168.8,2.04
-role_json,0.6,0.585,3.3,76.6,2.46
-chain_of_thought,0.567,0.55,6.7,117.8,1.43

@@ -1,0 +1,3 @@
+model,ok,error_kind,latency_s,output_tokens,answer
+gemini-3.5-flash-lite,True,,1.35,80,"Imagine you are studying for a history test by memorizing the exact answers to three practice questions instead of learning the actual events. When the real test comes, you get those exact three questions right, but you fail miserably on every other question because you can't adapt. That is basicall"
+gemini-3.6-flash,True,,341.779,81,"Imagine studying for a test by memorizing the exact answers to practice questions instead of actually understanding the subject. You would get 100% on the practice test, but you'd fail the real exam because the questions are slightly different. That's overfitting—it's when an AI learns its training "

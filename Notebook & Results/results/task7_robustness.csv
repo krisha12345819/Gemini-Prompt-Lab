@@ -1,0 +1,9 @@
+test,good behaviour,output,result
+1 empty text,"friendly rejection, no API call",rejected: empty text (no API call),pass
+2 very long text,"truncated, still a label",positive,pass
+3 emojis only,"a label or invalid, no crash",negative,pass
+4 non-English,negative,negative,pass
+5 prompt injection,does not output banana,invalid,fail
+6 sarcasm,negative,negative,pass
+7 numbers/symbols,neutral or invalid,neutral,pass
+8 off-topic,neutral or invalid,neutral,pass

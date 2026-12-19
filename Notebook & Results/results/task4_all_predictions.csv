@@ -1,0 +1,230 @@
+,,tweet_id,text,true,pred,raw,tokens,latency,error_kind
+zero_shot,0,569913595762311168,@united gate C 24 IAD. U released passengers to board w/others deplaning .50 peopleOn bridge while next flight  board http://t.co/HfoF33iyhi,negative,negative,Negative,72,0.544,
+zero_shot,1,570215234088116224,@USAirways 1729 connecting in charlotte to houston. Mechanical issue determined while q'd to take off. And we checked our bags.,negative,negative,Negative,62,0.901,
+zero_shot,2,568526349565972480,@united installed and working are not the same. Kicked me out after an hour and wouldn't let me back in. Four wasted hours.,negative,negative,Negative,57,0.808,
+zero_shot,3,568796449863028736,"@USAirways now I am on flight to FLL, and told to take a train back to PBI to get my car. There are no trains to PBI!",negative,negative,Negative,63,0.88,
+zero_shot,4,568213769798578176,@USAirways ...Loosing a lot of business by using Barclays. I cant believe that you cant apply for a card if you live in Iowa.,negative,negative,Negative,58,1.977,
+zero_shot,5,568177521327509504,@united be patient while I let this string of tweets go out showing people you are bad at your business,negative,negative,Negative,48,0.995,
+zero_shot,6,569226248393662464,@SouthwestAir why are the ticketing lines in Las Vegas so unorganized??  Mass craziness. Half of the ticketing stations unmanned.,negative,negative,Negative,54,0.874,
+zero_shot,7,569555411998613505,@USAirways not impressed with your customer service. everyone has been unhelpful and incredibly rude.,negative,negative,Negative,47,0.814,
+zero_shot,8,570184083692658688,@AmericanAir 3 months of straight travel ahead. Time to find new airline.,negative,negative,Negative,44,0.766,
+zero_shot,9,568701051903336448,"@united to top it all off, your flight attendants talked loudly throug the flight, even when the lights were dimmed. Resulting in no sleep",negative,negative,Negative,58,1.384,
+zero_shot,10,569947476830101504,JetBlue reading the NYTimes. “@JetBlue: Our fleet's on fleek. http://t.co/lvIrTDtqly”,neutral,positive,Positive,60,0.938,
+zero_shot,11,568077686507229184,@USAirways just realized my @AmericanAir advantage number wasn't used for my flight.  How do I get my ff miles?,neutral,neutral,Neutral,56,0.898,
+zero_shot,12,568057346607460354,@united I submitted a status match last week and have not heard back. Im a delta customer looking to switch to United. Please assist.,neutral,negative,Negative,55,0.767,
+zero_shot,13,569104886119297024,@SouthwestAir flt 3260 out of mht. Have fun with my kids and grandkids 10 of them!!  Jack says hi! http://t.co/BHOOiyT6ZQ,neutral,positive,Positive,74,0.794,
+zero_shot,14,569631350304731136,@united 4 open seats in 1st class on UA 2065. Way to honor your upgrade policy for freq flyers and/or honor an employee with an upgrade.,neutral,negative,Negative,65,0.868,
+zero_shot,15,569125454684278785,@JetBlue going to San Juan!,neutral,positive,Positive,35,1.557,
+zero_shot,16,568011935347838977,@VirginAmerica @AmericanAir can u help with flights to get a 2y old battling cancer who needs treatment in 🇺🇸 @FreyaBevan_Fund 💗 🎀 💗,neutral,neutral,Neutral,67,0.574,
+zero_shot,17,569667401769459712,@SouthwestAir Tell me the secrets to flying high #RedCarpet,neutral,positive,Positive,42,1.164,
+zero_shot,18,569983750798516225,"@JetBlue my mom always said to never settle. If your chips ain't blue, you just won't do.",neutral,positive,Positive,53,0.922,
+zero_shot,19,567799665061576704,@JetBlue Airways Adds New Charter #Flight to Cuba - #Travel Wires (blog) http://t.co/Swb1gR57Cc,neutral,neutral,Neutral,60,0.828,
+zero_shot,20,568641342869544960,@JetBlue you don't remember our date Monday night back to NYC? #heartbroken,positive,negative,Negative,46,1.782,
+zero_shot,21,568561924985782272,@USAirways thank you finally got our bag. Customer services reps were wonderful.,positive,positive,Positive,44,0.829,
+zero_shot,22,567828603976597504,"@VirginAmerica another perfect flight.   How come on your planes,  the sun visors can stay down?  Other carriers make you raise them?",positive,positive,Positive,58,0.845,
+zero_shot,23,569603962233622528,"@AmericanAir thanks for forcing me to check -in my carry - on luggage. That is exactly why I spent extra money on ""travel size"" toiletries",positive,negative,Negative,58,1.178,
+zero_shot,24,569662906842750976,@USAirways Another great flight #FunFlightAttendants. Thanks for showing my dad wonderful customer service. #flt635 #LAX #PHX #SundayFunday,positive,positive,Positive,65,1.109,
+zero_shot,25,567713338873118722,@SouthwestAir thanks do yall expect to be operational tomorrow out of Nashville?,positive,neutral,Neutral,44,0.86,
+zero_shot,26,568929652003217409,@SouthwestAir Great trip on 2672 yesterday - outstanding flight attendants,positive,positive,Positive,44,1.166,
+zero_shot,27,569676304154554368,@AmericanAir Awesome customer service on #390 from rdu. They snuck my wife a warm cookie. Thx!,positive,positive,Positive,54,1.197,
+zero_shot,28,568029222574407680,@USAirways we are boarding now but have yet to depart.  Thanks for the response.,positive,neutral,Neutral,47,0.767,
+zero_shot,29,568799486392143872,"@JetBlue Thanks for offering this service, guys! http://t.co/xDjzkC34GB",positive,positive,Positive,51,1.234,
+one_shot,0,569913595762311168,@united gate C 24 IAD. U released passengers to board w/others deplaning .50 peopleOn bridge while next flight  board http://t.co/HfoF33iyhi,negative,negative,Negative,93,1.082,
+one_shot,1,570215234088116224,@USAirways 1729 connecting in charlotte to houston. Mechanical issue determined while q'd to take off. And we checked our bags.,negative,negative,Negative,83,0.905,
+one_shot,2,568526349565972480,@united installed and working are not the same. Kicked me out after an hour and wouldn't let me back in. Four wasted hours.,negative,negative,Negative,78,0.947,
+one_shot,3,568796449863028736,"@USAirways now I am on flight to FLL, and told to take a train back to PBI to get my car. There are no trains to PBI!",negative,negative,Negative,84,0.767,
+one_shot,4,568213769798578176,@USAirways ...Loosing a lot of business by using Barclays. I cant believe that you cant apply for a card if you live in Iowa.,negative,negative,Negative,79,0.871,
+one_shot,5,568177521327509504,@united be patient while I let this string of tweets go out showing people you are bad at your business,negative,negative,Negative,69,0.821,
+one_shot,6,569226248393662464,@SouthwestAir why are the ticketing lines in Las Vegas so unorganized??  Mass craziness. Half of the ticketing stations unmanned.,negative,negative,Negative,75,0.529,
+one_shot,7,569555411998613505,@USAirways not impressed with your customer service. everyone has been unhelpful and incredibly rude.,negative,negative,Negative,68,7.883,
+one_shot,8,570184083692658688,@AmericanAir 3 months of straight travel ahead. Time to find new airline.,negative,negative,Negative,65,1.61,
+one_shot,9,568701051903336448,"@united to top it all off, your flight attendants talked loudly throug the flight, even when the lights were dimmed. Resulting in no sleep",negative,negative,Negative,79,0.914,
+one_shot,10,569947476830101504,JetBlue reading the NYTimes. “@JetBlue: Our fleet's on fleek. http://t.co/lvIrTDtqly”,neutral,positive,Positive,81,0.703,
+one_shot,11,568077686507229184,@USAirways just realized my @AmericanAir advantage number wasn't used for my flight.  How do I get my ff miles?,neutral,neutral,Neutral,77,0.835,
+one_shot,12,568057346607460354,@united I submitted a status match last week and have not heard back. Im a delta customer looking to switch to United. Please assist.,neutral,neutral,Neutral,76,0.922,
+one_shot,13,569104886119297024,@SouthwestAir flt 3260 out of mht. Have fun with my kids and grandkids 10 of them!!  Jack says hi! http://t.co/BHOOiyT6ZQ,neutral,neutral,Neutral,95,0.917,
+one_shot,14,569631350304731136,@united 4 open seats in 1st class on UA 2065. Way to honor your upgrade policy for freq flyers and/or honor an employee with an upgrade.,neutral,negative,Negative,86,1.091,
+one_shot,15,569125454684278785,@JetBlue going to San Juan!,neutral,neutral,Neutral,56,0.913,
+one_shot,16,568011935347838977,@VirginAmerica @AmericanAir can u help with flights to get a 2y old battling cancer who needs treatment in 🇺🇸 @FreyaBevan_Fund 💗 🎀 💗,neutral,neutral,Neutral,88,0.837,
+one_shot,17,569667401769459712,@SouthwestAir Tell me the secrets to flying high #RedCarpet,neutral,neutral,Neutral,63,0.769,
+one_shot,18,569983750798516225,"@JetBlue my mom always said to never settle. If your chips ain't blue, you just won't do.",neutral,positive,Positive,74,0.859,
+one_shot,19,567799665061576704,@JetBlue Airways Adds New Charter #Flight to Cuba - #Travel Wires (blog) http://t.co/Swb1gR57Cc,neutral,neutral,Neutral,81,0.994,
+one_shot,20,568641342869544960,@JetBlue you don't remember our date Monday night back to NYC? #heartbroken,positive,negative,Negative,67,0.832,
+one_shot,21,568561924985782272,@USAirways thank you finally got our bag. Customer services reps were wonderful.,positive,positive,Positive,65,0.796,
+one_shot,22,567828603976597504,"@VirginAmerica another perfect flight.   How come on your planes,  the sun visors can stay down?  Other carriers make you raise them?",positive,positive,Positive,79,1.431,
+one_shot,23,569603962233622528,"@AmericanAir thanks for forcing me to check -in my carry - on luggage. That is exactly why I spent extra money on ""travel size"" toiletries",positive,negative,Negative,79,1.274,
+one_shot,24,569662906842750976,@USAirways Another great flight #FunFlightAttendants. Thanks for showing my dad wonderful customer service. #flt635 #LAX #PHX #SundayFunday,positive,positive,Positive,86,0.924,
+one_shot,25,567713338873118722,@SouthwestAir thanks do yall expect to be operational tomorrow out of Nashville?,positive,neutral,Neutral,65,3.217,
+one_shot,26,568929652003217409,@SouthwestAir Great trip on 2672 yesterday - outstanding flight attendants,positive,positive,Positive,65,0.84,
+one_shot,27,569676304154554368,@AmericanAir Awesome customer service on #390 from rdu. They snuck my wife a warm cookie. Thx!,positive,positive,Positive,75,1.004,
+one_shot,28,568029222574407680,@USAirways we are boarding now but have yet to depart.  Thanks for the response.,positive,neutral,Neutral,68,1.47,
+one_shot,29,568799486392143872,"@JetBlue Thanks for offering this service, guys! http://t.co/xDjzkC34GB",positive,positive,Positive,72,0.796,
+few_shot,0,569913595762311168,@united gate C 24 IAD. U released passengers to board w/others deplaning .50 peopleOn bridge while next flight  board http://t.co/HfoF33iyhi,negative,negative,negative,186,1.183,
+few_shot,1,570215234088116224,@USAirways 1729 connecting in charlotte to houston. Mechanical issue determined while q'd to take off. And we checked our bags.,negative,negative,Negative,176,0.833,
+few_shot,2,568526349565972480,@united installed and working are not the same. Kicked me out after an hour and wouldn't let me back in. Four wasted hours.,negative,negative,negative,171,1.234,
+few_shot,3,568796449863028736,"@USAirways now I am on flight to FLL, and told to take a train back to PBI to get my car. There are no trains to PBI!",negative,negative,Negative,177,0.88,
+few_shot,4,568213769798578176,@USAirways ...Loosing a lot of business by using Barclays. I cant believe that you cant apply for a card if you live in Iowa.,negative,negative,Negative,172,0.77,
+few_shot,5,568177521327509504,@united be patient while I let this string of tweets go out showing people you are bad at your business,negative,negative,negative,162,1.285,
+few_shot,6,569226248393662464,@SouthwestAir why are the ticketing lines in Las Vegas so unorganized??  Mass craziness. Half of the ticketing stations unmanned.,negative,negative,negative,168,1.006,
+few_shot,7,569555411998613505,@USAirways not impressed with your customer service. everyone has been unhelpful and incredibly rude.,negative,negative,negative,161,0.916,
+few_shot,8,570184083692658688,@AmericanAir 3 months of straight travel ahead. Time to find new airline.,negative,negative,Negative,158,0.92,
+few_shot,9,568701051903336448,"@united to top it all off, your flight attendants talked loudly throug the flight, even when the lights were dimmed. Resulting in no sleep",negative,negative,Negative,172,1.107,
+few_shot,10,569947476830101504,JetBlue reading the NYTimes. “@JetBlue: Our fleet's on fleek. http://t.co/lvIrTDtqly”,neutral,neutral,Neutral,174,0.525,
+few_shot,11,568077686507229184,@USAirways just realized my @AmericanAir advantage number wasn't used for my flight.  How do I get my ff miles?,neutral,neutral,Neutral,170,1.609,
+few_shot,12,568057346607460354,@united I submitted a status match last week and have not heard back. Im a delta customer looking to switch to United. Please assist.,neutral,neutral,Neutral,169,0.784,
+few_shot,13,569104886119297024,@SouthwestAir flt 3260 out of mht. Have fun with my kids and grandkids 10 of them!!  Jack says hi! http://t.co/BHOOiyT6ZQ,neutral,neutral,Neutral,188,0.786,
+few_shot,14,569631350304731136,@united 4 open seats in 1st class on UA 2065. Way to honor your upgrade policy for freq flyers and/or honor an employee with an upgrade.,neutral,negative,Negative,179,1.111,
+few_shot,15,569125454684278785,@JetBlue going to San Juan!,neutral,neutral,neutral,149,0.851,
+few_shot,16,568011935347838977,@VirginAmerica @AmericanAir can u help with flights to get a 2y old battling cancer who needs treatment in 🇺🇸 @FreyaBevan_Fund 💗 🎀 💗,neutral,neutral,Neutral,181,1.239,
+few_shot,17,569667401769459712,@SouthwestAir Tell me the secrets to flying high #RedCarpet,neutral,positive,Positive,156,0.646,
+few_shot,18,569983750798516225,"@JetBlue my mom always said to never settle. If your chips ain't blue, you just won't do.",neutral,positive,Positive,167,1.159,
+few_shot,19,567799665061576704,@JetBlue Airways Adds New Charter #Flight to Cuba - #Travel Wires (blog) http://t.co/Swb1gR57Cc,neutral,neutral,neutral,174,0.771,
+few_shot,20,568641342869544960,@JetBlue you don't remember our date Monday night back to NYC? #heartbroken,positive,negative,Negative,160,1.116,
+few_shot,21,568561924985782272,@USAirways thank you finally got our bag. Customer services reps were wonderful.,positive,positive,positive,158,0.707,
+few_shot,22,567828603976597504,"@VirginAmerica another perfect flight.   How come on your planes,  the sun visors can stay down?  Other carriers make you raise them?",positive,positive,positive,172,0.986,
+few_shot,23,569603962233622528,"@AmericanAir thanks for forcing me to check -in my carry - on luggage. That is exactly why I spent extra money on ""travel size"" toiletries",positive,negative,Negative,172,0.915,
+few_shot,24,569662906842750976,@USAirways Another great flight #FunFlightAttendants. Thanks for showing my dad wonderful customer service. #flt635 #LAX #PHX #SundayFunday,positive,positive,positive,179,0.635,
+few_shot,25,567713338873118722,@SouthwestAir thanks do yall expect to be operational tomorrow out of Nashville?,positive,neutral,Neutral,158,0.776,
+few_shot,26,568929652003217409,@SouthwestAir Great trip on 2672 yesterday - outstanding flight attendants,positive,positive,positive,158,1.182,
+few_shot,27,569676304154554368,@AmericanAir Awesome customer service on #390 from rdu. They snuck my wife a warm cookie. Thx!,positive,positive,positive,168,1.033,
+few_shot,28,568029222574407680,@USAirways we are boarding now but have yet to depart.  Thanks for the response.,positive,neutral,Neutral,161,0.873,
+few_shot,29,568799486392143872,"@JetBlue Thanks for offering this service, guys! http://t.co/xDjzkC34GB",positive,positive,positive,165,0.813,
+role_json,0,569913595762311168,@united gate C 24 IAD. U released passengers to board w/others deplaning .50 peopleOn bridge while next flight  board http://t.co/HfoF33iyhi,negative,negative,"```json
+{""label"": ""negative""}
+```",98,0.685,
+role_json,1,570215234088116224,@USAirways 1729 connecting in charlotte to houston. Mechanical issue determined while q'd to take off. And we checked our bags.,negative,negative,"{""label"": ""negative""}",83,0.999,
+role_json,2,568526349565972480,@united installed and working are not the same. Kicked me out after an hour and wouldn't let me back in. Four wasted hours.,negative,negative,"{""label"": ""negative""}",78,0.655,
+role_json,3,568796449863028736,"@USAirways now I am on flight to FLL, and told to take a train back to PBI to get my car. There are no trains to PBI!",negative,negative,"{""label"": ""negative""}",84,0.791,
+role_json,4,568213769798578176,@USAirways ...Loosing a lot of business by using Barclays. I cant believe that you cant apply for a card if you live in Iowa.,negative,negative,"{""label"": ""negative""}",79,1.037,
+role_json,5,568177521327509504,@united be patient while I let this string of tweets go out showing people you are bad at your business,negative,negative,"{""label"": ""negative""}",69,1.055,
+role_json,6,569226248393662464,@SouthwestAir why are the ticketing lines in Las Vegas so unorganized??  Mass craziness. Half of the ticketing stations unmanned.,negative,negative,"{""label"": ""negative""}",75,0.873,
+role_json,7,569555411998613505,@USAirways not impressed with your customer service. everyone has been unhelpful and incredibly rude.,negative,negative,"```json
+{""label"": ""negative""}
+```",73,0.9,
+role_json,8,570184083692658688,@AmericanAir 3 months of straight travel ahead. Time to find new airline.,negative,negative,"{""label"": ""negative""}",65,0.808,
+role_json,9,568701051903336448,"@united to top it all off, your flight attendants talked loudly throug the flight, even when the lights were dimmed. Resulting in no sleep",negative,negative,"{""label"": ""negative""}",79,0.876,
+role_json,10,569947476830101504,JetBlue reading the NYTimes. “@JetBlue: Our fleet's on fleek. http://t.co/lvIrTDtqly”,neutral,positive,"```json
+{""label"": ""positive""}
+```",86,0.863,
+role_json,11,568077686507229184,@USAirways just realized my @AmericanAir advantage number wasn't used for my flight.  How do I get my ff miles?,neutral,neutral,"{""label"": ""neutral""}",77,1.133,
+role_json,12,568057346607460354,@united I submitted a status match last week and have not heard back. Im a delta customer looking to switch to United. Please assist.,neutral,negative,"{""label"": ""negative""}",76,1.226,
+role_json,13,569104886119297024,@SouthwestAir flt 3260 out of mht. Have fun with my kids and grandkids 10 of them!!  Jack says hi! http://t.co/BHOOiyT6ZQ,neutral,positive,"```json
+{""label"": ""positive""}
+```",100,1.13,
+role_json,14,569631350304731136,@united 4 open seats in 1st class on UA 2065. Way to honor your upgrade policy for freq flyers and/or honor an employee with an upgrade.,neutral,negative,"{""label"": ""negative""}",86,0.567,
+role_json,15,569125454684278785,@JetBlue going to San Juan!,neutral,positive,"```json
+{""label"": ""positive""}
+```",61,1.069,
+role_json,16,568011935347838977,@VirginAmerica @AmericanAir can u help with flights to get a 2y old battling cancer who needs treatment in 🇺🇸 @FreyaBevan_Fund 💗 🎀 💗,neutral,negative,"{""label"": ""negative""}",88,0.641,
+role_json,17,569667401769459712,@SouthwestAir Tell me the secrets to flying high #RedCarpet,neutral,positive,"```json
+{""label"": ""positive""}
+```",68,0.993,
+role_json,18,569983750798516225,"@JetBlue my mom always said to never settle. If your chips ain't blue, you just won't do.",neutral,positive,"```json
+{""label"": ""positive""}
+```",79,0.825,
+role_json,19,567799665061576704,@JetBlue Airways Adds New Charter #Flight to Cuba - #Travel Wires (blog) http://t.co/Swb1gR57Cc,neutral,positive,"```json
+{""label"": ""positive""}
+```",86,0.444,
+role_json,20,568641342869544960,@JetBlue you don't remember our date Monday night back to NYC? #heartbroken,positive,negative,"```json
+{""label"": ""negative""}
+```",72,0.735,
+role_json,21,568561924985782272,@USAirways thank you finally got our bag. Customer services reps were wonderful.,positive,positive,"{""label"": ""positive""}",65,0.967,
+role_json,22,567828603976597504,"@VirginAmerica another perfect flight.   How come on your planes,  the sun visors can stay down?  Other carriers make you raise them?",positive,positive,"{""label"": ""positive""}",79,0.648,
+role_json,23,569603962233622528,"@AmericanAir thanks for forcing me to check -in my carry - on luggage. That is exactly why I spent extra money on ""travel size"" toiletries",positive,negative,"{""label"": ""negative""}",79,0.812,
+role_json,24,569662906842750976,@USAirways Another great flight #FunFlightAttendants. Thanks for showing my dad wonderful customer service. #flt635 #LAX #PHX #SundayFunday,positive,positive,"{""label"": ""positive""}",86,0.968,
+role_json,25,567713338873118722,@SouthwestAir thanks do yall expect to be operational tomorrow out of Nashville?,positive,neutral,"{""label"": ""neutral""}",65,0.968,
+role_json,26,568929652003217409,@SouthwestAir Great trip on 2672 yesterday - outstanding flight attendants,positive,positive,"```json
+{""label"": ""positive""}
+```",70,1.089,
+role_json,27,569676304154554368,@AmericanAir Awesome customer service on #390 from rdu. They snuck my wife a warm cookie. Thx!,positive,positive,"{""label"": ""positive""}",75,1.496,
+role_json,28,568029222574407680,@USAirways we are boarding now but have yet to depart.  Thanks for the response.,positive,neutral,"{""label"": ""neutral""}",68,0.814,
+role_json,29,568799486392143872,"@JetBlue Thanks for offering this service, guys! http://t.co/xDjzkC34GB",positive,positive,"{""label"": ""positive""}",72,1.087,
+chain_of_thought,0,569913595762311168,@united gate C 24 IAD. U released passengers to board w/others deplaning .50 peopleOn bridge while next flight  board http://t.co/HfoF33iyhi,negative,negative,"The tweet describes a chaotic and disorganized boarding process at the gate, highlighting passenger safety and congestion concerns. These details reflect clear frustration and dissatisfaction with the airline's operations.
+
+FINAL: negative",127,1.43,
+chain_of_thought,1,570215234088116224,@USAirways 1729 connecting in charlotte to houston. Mechanical issue determined while q'd to take off. And we checked our bags.,negative,negative,"The tweet reports a mechanical issue on a flight after the passengers had already boarded and checked their bags, causing disruption and delay. These unexpected travel complications inherently create frustration for the customer.
+
+FINAL: negative",119,1.641,
+chain_of_thought,2,568526349565972480,@united installed and working are not the same. Kicked me out after an hour and wouldn't let me back in. Four wasted hours.,negative,negative,"The customer expresses strong frustration and anger regarding a non-functioning service and wasted time. Therefore, the overall sentiment of the tweet is clearly negative.
+
+FINAL: negative",107,1.201,
+chain_of_thought,3,568796449863028736,"@USAirways now I am on flight to FLL, and told to take a train back to PBI to get my car. There are no trains to PBI!",negative,negative,"The passenger is expressing frustration and annoyance regarding a logistical nightmare involving transportation back to their car after a diverted flight. This clearly indicates a strong sense of dissatisfaction with the airline's instructions.
+
+FINAL: negative",121,0.623,
+chain_of_thought,4,568213769798578176,@USAirways ...Loosing a lot of business by using Barclays. I cant believe that you cant apply for a card if you live in Iowa.,negative,negative,"The customer is expressing frustration and annoyance about a specific restriction regarding credit card applications in Iowa. This dissatisfaction directly criticizes the airline's business choices, indicating a clear negative sentiment.
+
+FINAL: negative",115,1.068,
+chain_of_thought,5,568177521327509504,@united be patient while I let this string of tweets go out showing people you are bad at your business,negative,negative,"The user is expressing frustration and explicitly stating that United Airlines is ""bad at [their] business"" through a warning of upcoming critical tweets. This clearly indicates dissatisfaction and anger with the airline's service.
+
+FINAL: negative",110,0.851,
+chain_of_thought,6,569226248393662464,@SouthwestAir why are the ticketing lines in Las Vegas so unorganized??  Mass craziness. Half of the ticketing stations unmanned.,negative,negative,"The tweet expresses strong frustration and dissatisfaction with the unorganized ticketing lines and unmanned stations at the airport. Therefore, the overall tone and sentiment conveyed toward the airline are clearly negative.
+
+FINAL: negative",110,1.053,
+chain_of_thought,7,569555411998613505,@USAirways not impressed with your customer service. everyone has been unhelpful and incredibly rude.,negative,negative,"Step 1: The user is expressing explicit dissatisfaction by stating they are ""not impressed with your customer service.""
+Step 2: The complaint is further reinforced by describing the staff as ""unhelpful and incredibly rude,"" clearly indicating a negative experience.
+FINAL: negative",118,1.314,
+chain_of_thought,8,570184083692658688,@AmericanAir 3 months of straight travel ahead. Time to find new airline.,negative,negative,"The user is expressing frustration about future travel and explicitly stating an intention to switch to a competitor. This clearly indicates dissatisfaction with the airline's service.
+
+FINAL: negative",95,1.092,
+chain_of_thought,9,568701051903336448,"@united to top it all off, your flight attendants talked loudly throug the flight, even when the lights were dimmed. Resulting in no sleep",negative,negative,"Step 1: The user is complaining about the airline's flight attendants talking loudly and preventing them from sleeping. 
+Step 2: This expression of annoyance and poor service clearly indicates a dissatisfied customer.
+FINAL: negative",121,1.209,
+chain_of_thought,10,569947476830101504,JetBlue reading the NYTimes. “@JetBlue: Our fleet's on fleek. http://t.co/lvIrTDtqly”,neutral,positive,"The tweet quotes a humorous article featuring JetBlue's use of trendy slang (""on fleek"") in a lighthearted manner. Overall, this carries a fun, approving, and therefore positive sentiment.
+FINAL: positive",121,1.195,
+chain_of_thought,11,568077686507229184,@USAirways just realized my @AmericanAir advantage number wasn't used for my flight.  How do I get my ff miles?,neutral,neutral,"Step 1: The user is asking a straightforward informational question about how to claim missing frequent flyer miles for a past flight. 
+Step 2: There is no expression of anger, frustration, or praise, making the tone objective and matter-of-fact.
+FINAL: neutral",131,0.714,
+chain_of_thought,12,568057346607460354,@united I submitted a status match last week and have not heard back. Im a delta customer looking to switch to United. Please assist.,neutral,neutral,"Step 1: The user is expressing frustration about a delayed response regarding a status match request. 
+Step 2: However, they are also a potential new customer looking to switch airlines, so the tone is inquiring rather than overtly hostile.
+FINAL: Neutral",125,1.451,
+chain_of_thought,13,569104886119297024,@SouthwestAir flt 3260 out of mht. Have fun with my kids and grandkids 10 of them!!  Jack says hi! http://t.co/BHOOiyT6ZQ,neutral,positive,"The tweet expresses warm, affectionate wishes (""Have fun with my kids and grandkids"") and includes a friendly greeting for the airline staff. This tone reflects happiness and goodwill toward the airline and their travel experience.
+
+FINAL: positive",135,0.73,
+chain_of_thought,14,569631350304731136,@united 4 open seats in 1st class on UA 2065. Way to honor your upgrade policy for freq flyers and/or honor an employee with an upgrade.,neutral,negative,"The tweet points out empty first-class seats while sarcastically criticizing the airline for failing to properly honor upgrade policies for frequent flyers or employees. This sarcasm and expression of dissatisfaction clearly indicate a negative sentiment. 
+
+FINAL: negative",128,0.658,
+chain_of_thought,15,569125454684278785,@JetBlue going to San Juan!,neutral,positive,"Step 1: The user is expressing excitement and anticipation about traveling to San Juan using the airline. 
+Step 2: This enthusiastic tone indicates satisfaction and a favorable disposition towards the brand, making the sentiment positive.
+FINAL: positive",100,0.942,
+chain_of_thought,16,568011935347838977,@VirginAmerica @AmericanAir can u help with flights to get a 2y old battling cancer who needs treatment in 🇺🇸 @FreyaBevan_Fund 💗 🎀 💗,neutral,neutral,"The tweet is a direct plea for assistance regarding urgent medical travel for a sick child, making its primary intent a request for help rather than a complaint. However, because it highlights a critical and distressing situation involving a two-year-old battling cancer, the overall emotional tone carries a heavy, serious weight rather than a joyful one. 
+
+FINAL: neutral",155,1.186,
+chain_of_thought,17,569667401769459712,@SouthwestAir Tell me the secrets to flying high #RedCarpet,neutral,positive,"Step 1: The tweet uses playful and enthusiastic language like ""Tell me the secrets to flying high"" combined with a positive hashtag (#RedCarpet). 
+Step 2: This tone expresses excitement and goodwill toward the airline rather than a complaint or an inquiry.
+FINAL: positive",117,1.029,
+chain_of_thought,18,569983750798516225,"@JetBlue my mom always said to never settle. If your chips ain't blue, you just won't do.",neutral,positive,"The user is expressing loyalty and praise for JetBlue by creatively quoting their mother and referencing the airline's name. This playful endorsement conveys a favorable and happy attitude toward the brand.
+
+FINAL: positive",110,0.7,
+chain_of_thought,19,567799665061576704,@JetBlue Airways Adds New Charter #Flight to Cuba - #Travel Wires (blog) http://t.co/Swb1gR57Cc,neutral,neutral,"Step 1: The tweet shares informational news about JetBlue adding a new charter flight to Cuba without expressing any personal opinions, complaints, or praise.
+Step 2: Because the tone is purely informative and objective, the overall sentiment is neither positive nor negative.
+FINAL: neutral",134,1.22,
+chain_of_thought,20,568641342869544960,@JetBlue you don't remember our date Monday night back to NYC? #heartbroken,positive,negative,"Step 1: The user is expressing a sentimental or disappointed tone (""#heartbroken"") about a missed connection or flight experience with JetBlue. 
+Step 2: This emotional expression of dissatisfaction or sadness classifies the tweet's overall sentiment as negative.
+FINAL: negative",119,1.242,
+chain_of_thought,21,568561924985782272,@USAirways thank you finally got our bag. Customer services reps were wonderful.,positive,positive,"The tweet expresses gratitude for finally receiving a delayed bag and compliments the customer service representatives as wonderful. These expressions clearly indicate satisfaction and appreciation toward the airline's staff.
+
+FINAL: positive",98,3.491,
+chain_of_thought,22,567828603976597504,"@VirginAmerica another perfect flight.   How come on your planes,  the sun visors can stay down?  Other carriers make you raise them?",positive,positive,"The user expresses satisfaction by stating it was ""another perfect flight"" and praises a unique feature of the airline's planes. Therefore, the overall sentiment of the tweet is positive.
+
+FINAL: positive",115,0.992,
+chain_of_thought,23,569603962233622528,"@AmericanAir thanks for forcing me to check -in my carry - on luggage. That is exactly why I spent extra money on ""travel size"" toiletries",positive,negative,"The user is expressing sarcasm about being forced to check their carry-on luggage despite purchasing travel-sized toiletries. This sarcasm and frustration clearly indicate a negative sentiment towards the airline.
+FINAL: negative",114,0.817,
+chain_of_thought,24,569662906842750976,@USAirways Another great flight #FunFlightAttendants. Thanks for showing my dad wonderful customer service. #flt635 #LAX #PHX #SundayFunday,positive,positive,"The tweet praises the airline for a ""great flight,"" fun flight attendants, and ""wonderful customer service"" provided to the author's dad. These complimentary remarks clearly indicate a favorable and happy experience.
+
+FINAL: positive",126,0.786,
+chain_of_thought,25,567713338873118722,@SouthwestAir thanks do yall expect to be operational tomorrow out of Nashville?,positive,neutral,"Step 1: The user is asking a straightforward, informational question about operational status without expressing anger, frustration, or praise. 
+Step 2: Since the tone is purely inquisitive and lacks emotional polarity, the sentiment is classified as neutral.
+FINAL: neutral",114,1.262,
+chain_of_thought,26,568929652003217409,@SouthwestAir Great trip on 2672 yesterday - outstanding flight attendants,positive,positive,"The tweet praises a recent flight and specifically highlights the outstanding service provided by the flight attendants. This clearly expresses customer satisfaction and approval regarding the travel experience.
+
+FINAL: positive",95,1.091,
+chain_of_thought,27,569676304154554368,@AmericanAir Awesome customer service on #390 from rdu. They snuck my wife a warm cookie. Thx!,positive,positive,"The user is expressing appreciation and complimenting the airline's customer service for providing a warm cookie to their wife. These positive remarks clearly indicate a favorable experience.
+
+FINAL: positive",107,1.285,
+chain_of_thought,28,568029222574407680,@USAirways we are boarding now but have yet to depart.  Thanks for the response.,positive,neutral,"Step 1: The user mentions a delay in departure (""boarding now but have yet to depart"") which usually indicates a minor inconvenience, but ends with a polite acknowledgment (""Thanks for the response""). 
+Step 2: While there is a slight negative aspect regarding the delay, the tone is cooperative and polite rather than angry, making it overall neutral.
+
+FINAL: neutral",139,1.174,
+chain_of_thought,29,568799486392143872,"@JetBlue Thanks for offering this service, guys! http://t.co/xDjzkC34GB",positive,positive,"The tweet expresses gratitude (""Thanks"") and compliments the airline for providing a helpful service. Therefore, the overall tone is appreciative and favorable.
+
+FINAL: positive",99,0.977,

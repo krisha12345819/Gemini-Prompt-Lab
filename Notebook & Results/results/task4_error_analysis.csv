@@ -1,0 +1,9 @@
+technique,tweet_id,true,pred,text,raw_output
+one_shot,569947476830101504,neutral,positive,JetBlue reading the NYTimes. “@JetBlue: Our fleet's on fleek. http://t.co/lvIrTDtqly”,Positive
+one_shot,569631350304731136,neutral,negative,@united 4 open seats in 1st class on UA 2065. Way to honor your upgrade policy for freq flyers and/or honor an employee with an upgrade.,Negative
+one_shot,569983750798516225,neutral,positive,"@JetBlue my mom always said to never settle. If your chips ain't blue, you just won't do.",Positive
+one_shot,568641342869544960,positive,negative,@JetBlue you don't remember our date Monday night back to NYC? #heartbroken,Negative
+one_shot,569603962233622528,positive,negative,"@AmericanAir thanks for forcing me to check -in my carry - on luggage. That is exactly why I spent extra money on ""travel size"" toiletries",Negative
+one_shot,567713338873118722,positive,neutral,@SouthwestAir thanks do yall expect to be operational tomorrow out of Nashville?,Neutral
+one_shot,568029222574407680,positive,neutral,@USAirways we are boarding now but have yet to depart.  Thanks for the response.,Neutral
+few_shot,569667401769459712,neutral,positive,@SouthwestAir Tell me the secrets to flying high #RedCarpet,Positive

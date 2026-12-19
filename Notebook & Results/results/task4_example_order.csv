@@ -1,0 +1,4 @@
+technique,n_scored,api_errors,accuracy,macro_f1,invalid_%,avg_tokens,avg_latency_s
+few_shot_original,30,0,0.767,0.758,0.0,168.7,0.96
+few_shot_reversed,30,0,0.767,0.758,0.0,168.7,0.87
+few_shot_shuffled,30,0,0.767,0.758,0.0,168.7,0.96

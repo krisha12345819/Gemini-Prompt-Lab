@@ -1,0 +1,5 @@
+assistant,P1_explain,P2_code,P3_summary,P4_live,evidence,average
+ChatGPT,5,5,4,5,screenshots/06_assistant_scores/,4.75
+Gemini,5,4,5,5,screenshots/06_assistant_scores/,4.75
+Claude,5,5,5,3,screenshots/06_assistant_scores/,4.5
+Meta AI,4,4,4,4,screenshots/06_assistant_scores/,4.0
